@@ -1,15 +1,15 @@
 /* External CSS alongside Bootstrap 5 for AKANDWANAHO SIMON KATOZI Submission Page */
 
 :root {
-  --page-bg: #e9eef5;
-  --panel-start: #1c2433;
-  --panel-end: #0f141e;
-  --panel-border: rgba(255, 255, 255, 0.14);
-  --text-main: #f8fafc;
-  --text-muted: #cbd5e1;
-  --accent: #60a5fa;
-  --accent-hover: #93c5fd;
-  --panel-shadow: 0 12px 28px rgba(15, 23, 42, 0.24);
+  --page-bg: #f4f2ec;
+  --panel-bg: #202458;
+  --panel-hover: #2c3172;
+  --panel-border: rgba(255, 255, 255, 0.16);
+  --text-main: #ffffff;
+  --text-muted: #d9ddf0;
+  --accent: #9bc4ff;
+  --accent-hover: #f3e1c8;
+  --panel-shadow: 0 10px 24px rgba(32, 36, 88, 0.18);
 }
 
 * {
@@ -19,7 +19,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(180deg, #f3f6fb 0%, var(--page-bg) 100%);
+  background-color: var(--page-bg);
   color: var(--text-main);
   font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
@@ -28,9 +28,9 @@ body {
   max-width: 1120px;
 }
 
-/* Shared Dark Slate Panel Style (matching illustration layout) */
+/* Shared Dark Navy Panel Style (matching illustration layout and photos) */
 .panel-card {
-  background: linear-gradient(155deg, var(--panel-start) 0%, var(--panel-end) 100%);
+  background-color: var(--panel-bg);
   border: 1px solid var(--panel-border);
   border-radius: 10px;
   box-shadow: var(--panel-shadow);
@@ -69,9 +69,9 @@ body {
   height: 360px;
   border-radius: 8px;
   overflow: hidden;
-  background-color: #0b0f17;
+  background-color: #16183d;
   cursor: pointer;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .photo-frame:focus-visible {
@@ -99,29 +99,29 @@ body {
   bottom: 12px;
   padding: 6px 12px;
   border-radius: 6px;
-  background: rgba(15, 20, 30, 0.82);
+  background: rgba(24, 27, 68, 0.84);
   backdrop-filter: blur(4px);
-  color: #e2e8f0;
+  color: #edf0fb;
   font-size: 0.82rem;
   text-align: center;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .btn-panel {
-  background: linear-gradient(155deg, var(--panel-start) 0%, var(--panel-end) 100%);
+  background-color: var(--panel-bg);
   color: #ffffff;
   border: 1px solid var(--panel-border);
   border-radius: 8px;
   padding: 0.72rem 1rem;
   font-weight: 600;
   font-size: 0.95rem;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
-  transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+  box-shadow: 0 6px 16px rgba(32, 36, 88, 0.16);
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .btn-panel:hover,
 .btn-panel:focus-visible {
-  background: linear-gradient(155deg, #273349 0%, #161e2d 100%);
+  background-color: var(--panel-hover);
   color: var(--accent-hover);
   border-color: var(--accent);
   transform: translateY(-1px);
