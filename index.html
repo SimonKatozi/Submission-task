@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AKANDWANAHO SIMON KATOZI - 26/BSE/BU/R/0008 - 26/SEM/BU/Exam2412</title>
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container py-4 py-md-5 page-shell">
+
+    <!-- Header: "your name - regno - exam pass no" -->
+    <header class="panel-card exam-header text-center mb-4">
+      <p class="header-subtitle mb-1">End of Semester Examination Submission</p>
+      <h1 class="header-title mb-0">
+        AKANDWANAHO SIMON KATOZI - 26/BSE/BU/R/0008 - 26/SEM/BU/Exam2412
+      </h1>
+    </header>
+
+    <!-- Main Row: Photo Switcher (Left) + Student Details (Right) -->
+    <main>
+      <section class="row g-4 align-items-stretch mb-4" aria-label="Student profile and details">
+
+        <!-- Left Column: Interactive Photo + Next / Previous Buttons -->
+        <div class="col-12 col-lg-5 d-flex flex-column">
+          <div class="panel-card photo-panel flex-grow-1 d-flex flex-column justify-content-between">
+            <div class="photo-frame" id="photoFrame" role="button" tabindex="0"
+              aria-label="Student photo. Click to switch to the second photo.">
+              <img id="studentPhoto" src="idphoto.jpg" alt="Portrait photo of AKANDWANAHO SIMON KATOZI (ID Photo)">
+              <span class="photo-badge" id="photoBadge">Photo 1 of 2 &bull; Click image to switch</span>
+            </div>
+          </div>
+
+          <div class="row g-3 mt-1">
+            <div class="col-6">
+              <button type="button" id="nextImageBtn" class="btn btn-panel w-100">
+                Next Image <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="col-6">
+              <button type="button" id="prevImageBtn" class="btn btn-panel w-100">
+                <i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Previous Image
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Your Details -->
+        <div class="col-12 col-lg-7">
+          <div class="panel-card details-panel h-100 d-flex flex-column justify-content-center">
+            <h2 class="section-heading mb-4">Your details</h2>
+            <ul class="details-list list-unstyled mb-0">
+              <li>
+                <span class="detail-label"><i class="bi bi-person-fill me-2" aria-hidden="true"></i>Name:</span>
+                <span class="detail-value">AKANDWANAHO SIMON KATOZI</span>
+              </li>
+              <li>
+                <span class="detail-label"><i class="bi bi-card-text me-2" aria-hidden="true"></i>Reg No:</span>
+                <span class="detail-value">26/BSE/BU/R/0008</span>
+              </li>
+              <li>
+                <span class="detail-label"><i class="bi bi-patch-check-fill me-2" aria-hidden="true"></i>Exam Pass No:</span>
+                <span class="detail-value">26/SEM/BU/Exam2412</span>
+              </li>
+              <li>
+                <span class="detail-label"><i class="bi bi-github me-2" aria-hidden="true"></i>GitHub Username:</span>
+                <a class="detail-link" href="https://github.com/SimonKatozi" target="_blank" rel="noopener noreferrer">
+                  SimonKatozi <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <span class="detail-label"><i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>Email:</span>
+                <a class="detail-link" href="mailto:simonkatozi@gmail.com">simonkatozi@gmail.com</a>
+              </li>
+              <li>
+                <span class="detail-label"><i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>Phone Contact:</span>
+                <a class="detail-link" href="tel:+256771828103">+256 771 828103</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Links Row: Personal Website Links & Organisational Website Links -->
+      <section class="row g-4 mb-4" aria-label="Website and repository links">
+        <div class="col-12 col-md-6">
+          <div class="panel-card links-panel h-100">
+            <h2 class="links-heading mb-3">Personal Website Links:</h2>
+            <ul class="links-list list-unstyled mb-0">
+              <li>
+                <span class="link-caption">GitHub Profile (Username):</span>
+                <a href="https://github.com/SimonKatozi" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github me-1" aria-hidden="true"></i>
+                  https://github.com/SimonKatozi
+                </a>
+              </li>
+              <li>
+                <span class="link-caption">Personal Website Link (GitHub Repository):</span>
+                <a href="https://github.com/SimonKatozi/my-portofolio-AKANDWANAHO-SIMON-KATOZI.git" target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="bi bi-code-slash me-1" aria-hidden="true"></i>
+                  https://github.com/SimonKatozi/my-portofolio-AKANDWANAHO-SIMON-KATOZI.git
+                </a>
+              </li>
+              <li>
+                <span class="link-caption">Personal Webpage Link (GitHub Pages):</span>
+                <a href="https://simonkatozi.github.io/my-portofolio-AKANDWANAHO-SIMON-KATOZI/" target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="bi bi-globe me-1" aria-hidden="true"></i>
+                  https://simonkatozi.github.io/my-portofolio-AKANDWANAHO-SIMON-KATOZI/
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="panel-card links-panel h-100">
+            <h2 class="links-heading mb-3">Organisational Website Links:</h2>
+            <ul class="links-list list-unstyled mb-0">
+              <li>
+                <span class="link-caption">Project Website Link (GitHub Repository):</span>
+                <a href="https://github.com/SimonKatozi/END-OF-SEMISTER-PROJECT.git" target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="bi bi-code-slash me-1" aria-hidden="true"></i>
+                  https://github.com/SimonKatozi/END-OF-SEMISTER-PROJECT.git
+                </a>
+              </li>
+              <li>
+                <span class="link-caption">Project Webpage Link (GitHub Pages):</span>
+                <a href="https://simonkatozi.github.io/END-OF-SEMISTER-PROJECT/" target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="bi bi-globe me-1" aria-hidden="true"></i>
+                  https://simonkatozi.github.io/END-OF-SEMISTER-PROJECT/
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="panel-card exam-footer text-center">
+      <p class="mb-0">
+        Footer: designed by <strong>AKANDWANAHO SIMON KATOZI</strong> &bull; 26/BSE/BU/R/0008 &bull; 26/SEM/BU/Exam2412
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Photo Switcher JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>

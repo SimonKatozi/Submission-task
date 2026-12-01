@@ -1,0 +1,243 @@
+/* External CSS alongside Bootstrap 5 for AKANDWANAHO SIMON KATOZI Submission Page */
+
+:root {
+  --page-bg: #e9eef5;
+  --panel-start: #1c2433;
+  --panel-end: #0f141e;
+  --panel-border: rgba(255, 255, 255, 0.14);
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --panel-shadow: 0 12px 28px rgba(15, 23, 42, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f3f6fb 0%, var(--page-bg) 100%);
+  color: var(--text-main);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.page-shell {
+  max-width: 1120px;
+}
+
+/* Shared Dark Slate Panel Style (matching illustration layout) */
+.panel-card {
+  background: linear-gradient(155deg, var(--panel-start) 0%, var(--panel-end) 100%);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  box-shadow: var(--panel-shadow);
+  padding: 1.5rem;
+  color: var(--text-main);
+}
+
+/* Header */
+.exam-header {
+  padding: 1.75rem 1.5rem;
+}
+
+.header-subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.header-title {
+  font-size: clamp(1.2rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+/* Photo Box & Buttons */
+.photo-panel {
+  padding: 1rem;
+}
+
+.photo-frame {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #0b0f17;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.photo-frame:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.25s ease;
+}
+
+.photo-frame:hover img {
+  transform: scale(1.02);
+}
+
+.photo-badge {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: rgba(15, 20, 30, 0.82);
+  backdrop-filter: blur(4px);
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.btn-panel {
+  background: linear-gradient(155deg, var(--panel-start) 0%, var(--panel-end) 100%);
+  color: #ffffff;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 0.72rem 1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+  transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn-panel:hover,
+.btn-panel:focus-visible {
+  background: linear-gradient(155deg, #273349 0%, #161e2d 100%);
+  color: var(--accent-hover);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.btn-panel:active {
+  transform: translateY(0);
+}
+
+/* Details Panel */
+.details-panel {
+  padding: 2rem 2.25rem;
+}
+
+.section-heading {
+  font-size: 1.55rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding-bottom: 0.65rem;
+}
+
+.details-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+  font-size: 1.05rem;
+}
+
+.details-list li:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: var(--text-muted);
+  font-weight: 600;
+  min-width: 175px;
+}
+
+.detail-value {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.detail-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.detail-link:hover,
+.detail-link:focus-visible {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Links Panels */
+.links-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #ffffff;
+}
+
+.links-list li {
+  margin-bottom: 0.9rem;
+}
+
+.links-list li:last-child {
+  margin-bottom: 0;
+}
+
+.link-caption {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 0.2rem;
+}
+
+.links-list a {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 500;
+  word-break: break-all;
+  transition: color 0.15s ease;
+}
+
+.links-list a:hover,
+.links-list a:focus-visible {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Footer */
+.exam-footer {
+  padding: 1rem 1.5rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 575.98px) {
+  .details-panel {
+    padding: 1.5rem;
+  }
+
+  .photo-frame {
+    height: 300px;
+  }
+
+  .detail-label {
+    min-width: 100%;
+  }
+}
